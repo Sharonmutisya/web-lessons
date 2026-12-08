@@ -1,0 +1,34 @@
+header {
+    background-color: darkorange;
+    padding: 20px;
+}
+body {
+    background-color: lightyellow;
+    font-family: Arial, sans-serif;
+    color: #04f535;
+    text-align: center;
+    font-size: 18px;
+}
+h1 {
+    color: darkmagenta;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: navy;
+}
+article {
+    background-color: white;
+    border: 2px solid blue;
+    border-radius: 10px;
+    padding: 40px;
+    margin: 20px;
+}
+img{
+    border-radius: 100%;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+}
