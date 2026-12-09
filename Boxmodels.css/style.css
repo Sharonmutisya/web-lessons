@@ -26,8 +26,8 @@ article {
     border: 2px solid darkblue;
     border-radius: 10px;
     padding: 40px;
-    margin: 10px 20px 30px 40px; /* top, right, bottom, left (clockwise) */
-    width: 300px;
+    margin: 50x;
+    width: 500px;
 }
 img{
     border-radius: 100%;
@@ -40,4 +40,19 @@ footer {
     background-color: lightblue;
     border-color: orange;
     border-width: 4px;
+}
+.button {
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+.button:hover {
+    background-color: orange;
+    transform: scale(1.1);
+}
+.center {
+    text-align: center;
 }
